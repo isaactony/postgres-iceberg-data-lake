@@ -1,0 +1,2 @@
+{"label": "idle", "seconds": 120.0, "point_n": 1194, "point_p50_ms": 1.908, "point_p99_ms": 8.902, "point_max_ms": 60.564, "recent_n": 120, "recent_p50_ms": 2.155, "recent_p99_ms": 11.59, "at": "2026-12-05T07:21:39+0100"}
+{"label": "init", "seconds": 24.6, "point_n": 245, "point_p50_ms": 1.702, "point_p99_ms": 6.511, "point_max_ms": 22.185, "recent_n": 25, "recent_p50_ms": 1.995, "recent_p99_ms": 4.196, "at": "2026-12-05T07:22:41+0100"}

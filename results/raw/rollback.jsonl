@@ -1,0 +1,4 @@
+{"step": "before", "snapshot_id": 2244793274908754067, "rows": 5616319, "distinct_ids": 5616319, "duplicates": 0, "postgres_rows_up_to_max_id": 5616319, "reconciles": true, "at": "2026-12-05T08:35:23+0100"}
+{"step": "after bad export", "snapshot_id": 7044027403695837046, "rows": 5621624, "distinct_ids": 5616624, "duplicates": 5000, "postgres_rows_up_to_max_id": 5616624, "reconciles": false, "at": "2026-12-05T08:35:30+0100"}
+{"step": "after rollback", "seconds": 0.11, "snapshot_id": 2244793274908754067, "rows": 5616319, "distinct_ids": 5616319, "duplicates": 0, "postgres_rows_up_to_max_id": 5616319, "reconciles": true, "at": "2026-12-05T08:35:32+0100"}
+{"step": "after next normal export", "snapshot_id": 7116586498610318633, "rows": 5616730, "distinct_ids": 5616730, "duplicates": 0, "postgres_rows_up_to_max_id": 5616730, "reconciles": true, "at": "2026-12-05T08:35:43+0100"}

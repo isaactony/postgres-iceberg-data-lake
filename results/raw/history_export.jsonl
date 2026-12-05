@@ -1,0 +1,1 @@
+{"customers": {"rows": 1000000, "seconds": 2.74, "files": 1, "bytes": 14160262}, "orders": {"rows": 22204331, "seconds": 39.08, "files": 25, "bytes": 398678681}, "at": "2026-12-05T07:26:53+0100"}

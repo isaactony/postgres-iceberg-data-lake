@@ -1,0 +1,4 @@
+{"table": "lake.shop.orders", "snapshots": 1, "referenced": 8, "objects": 77, "bytes": 109381771, "orphans": 68, "orphan_bytes": 5374483, "deleted": true, "at": "2026-12-05T10:20:42+0100"}
+{"table": "lake.shop.payments", "snapshots": 1, "referenced": 8, "objects": 76, "bytes": 81120953, "orphans": 68, "orphan_bytes": 3838416, "deleted": true, "at": "2026-12-05T10:20:46+0100"}
+{"table": "lake.shop.customers", "snapshots": 1, "referenced": 1, "objects": 1, "bytes": 1802893, "orphans": 0, "orphan_bytes": 0, "deleted": true, "at": "2026-12-05T10:20:47+0100"}
+{"table": "lake.shop.products", "snapshots": 1, "referenced": 1, "objects": 134, "bytes": 7225456, "orphans": 133, "orphan_bytes": 7140260, "deleted": true, "at": "2026-12-05T10:20:55+0100"}

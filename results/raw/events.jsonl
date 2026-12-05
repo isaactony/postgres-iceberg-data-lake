@@ -1,0 +1,2 @@
+{"event": "add-payment-status", "sql": "ALTER TABLE lake.shop.orders ADD COLUMN payment_status VARCHAR", "seconds": 0.097, "last_snapshot": 8229904321429786010, "files_before": 38, "files_after": 38, "schema_versions": 2, "at": "2026-12-05T08:13:41+0100"}
+{"event": "rename-total", "sql": "ALTER TABLE lake.shop.orders RENAME COLUMN total TO order_total", "seconds": 0.07, "last_snapshot": 4776218805656897240, "files_before": 68, "files_after": 68, "schema_versions": 3, "at": "2026-12-05T08:31:51+0100"}
